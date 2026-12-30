@@ -1,0 +1,62 @@
+# Installed packages (recreate with: npm install)
+node_modules/
+
+# Build output (recreate with: npm run vite:build, npm run build, npm run build:packages)
+dist/
+dist-ssr/
+release/
+.next/
+out/
+.webpack/
+*.tsbuildinfo
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+.cache/
+.eslintcache
+coverage/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.local
+
+# AI model weights and engine files (many GB, never commit these)
+*.safetensors
+*.gguf
+*.ckpt
+*.pth
+*.sft
+/local-ai/
+/build/local-ai/*
+!/build/local-ai/README.md
+
+# Generated media (screenshots for the README belong in docs/screenshots/)
+/outputs/
+/runs/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
